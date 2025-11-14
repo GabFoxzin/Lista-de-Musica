@@ -1,0 +1,11 @@
+<h1>Lista de Músicas</h1>
+
+<a href="/adicionar/">Adicionar nova música</a>
+
+<ul>
+    {% for m in musicas %}
+        <li>{{ m.titulo }} - {{ m.artista }}</li>
+    {% empty %}
+        <li>Nenhuma música cadastrada ainda.</li>
+    {% endfor %}
+</ul>
